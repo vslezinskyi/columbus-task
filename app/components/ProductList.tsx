@@ -19,7 +19,11 @@ const ProductList = ({ data }: Props) => {
 
   return (
     <main className={styles.main}>
-      <Header logo={data.logo} cartCount={cartCount} />
+      <Header
+        logoAlt={data.logo.altText}
+        logoUrl={data.logo.url}
+        cartCount={cartCount}
+      />
       <ul className={styles.grid}>
         {data.products.map((p) => (
           <ProductCard

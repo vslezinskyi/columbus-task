@@ -35,9 +35,9 @@ const ProductCard = ({
         height={200}
       />
       <div className={styles.body}>
-        <span className={styles.title}>{title}</span>
-        <span className={styles.description}>{description}</span>
-        <span className={styles.brand}>{brandName}</span>
+        <h3 className={styles.title}>{title}</h3>
+        <p className={styles.description}>{description}</p>
+        <p className={styles.brand}>{brandName}</p>
         <ProductPrice price={price} promotion={promotion} />
         <button className={styles.btn} onClick={onCardAdd}>
           Add to card
